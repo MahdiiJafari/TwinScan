@@ -1,0 +1,1 @@
+Graph theory uses vertices and edges. Jaccard measures text similarity.
